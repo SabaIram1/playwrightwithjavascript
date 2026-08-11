@@ -1,0 +1,32 @@
+import { test, expect } from '@playwright/test';
+
+test('test', async ({ page }) => {
+  await page.locator('body').click();
+  await page.locator('body').click();
+  await page.locator('body').click();
+  await page.locator('body').click();
+  await page.goto('https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsauce%2Bdemo.com%26oq%3Dsauce%2Bdemo.com%26gs_lcrp%3DEgZjaHJvbWUyBggAEEUYOdIBCDU3ODFqMGoyqAIAsAIA%26sourceid%3Dchrome%26ie%3DUTF-8%26sei%3DKKxxavOFN9mD9u8P3qTUmAM&q=EgQnJ6QkGKnYxtMGIjCRMouzNPc6lFvl-5wPZX9Ir-lsm4yJwGE0P8OPmkKoleRDgiXqwQ9W3lY5X8XyQnYyAVJaAUM');
+  await page.locator('iframe[name="a-aummhktlkl6a"]').contentFrame().getByRole('checkbox', { name: 'I\'m not a robot' }).click();
+  await page.locator('iframe[name="c-aummhktlkl6a"]').contentFrame().locator('[id="9"]').click();
+  await page.locator('iframe[name="c-aummhktlkl6a"]').contentFrame().locator('[id="13"]').click();
+  await page.locator('iframe[name="c-aummhktlkl6a"]').contentFrame().locator('[id="12"]').click();
+  await page.locator('iframe[name="c-aummhktlkl6a"]').contentFrame().locator('[id="8"]').click();
+  await page.locator('iframe[name="c-aummhktlkl6a"]').contentFrame().locator('[id="10"]').click();
+  await page.locator('iframe[name="c-aummhktlkl6a"]').contentFrame().locator('[id="11"]').click();
+  await page.locator('iframe[name="c-aummhktlkl6a"]').contentFrame().locator('[id="15"]').click();
+  await page.locator('iframe[name="c-aummhktlkl6a"]').contentFrame().getByRole('button', { name: 'Verify' }).click();
+  await page.locator('iframe[name="c-aummhktlkl6a"]').contentFrame().locator('[id="0"]').click();
+  await page.locator('iframe[name="c-aummhktlkl6a"]').contentFrame().locator('[id="4"]').click();
+  await page.locator('iframe[name="c-aummhktlkl6a"]').contentFrame().locator('[id="8"]').click();
+  await page.locator('iframe[name="c-aummhktlkl6a"]').contentFrame().getByRole('button', { name: 'Verify' }).click();
+  await page.locator('span').filter({ hasText: 'Sauce DemoSauce Demohttps://' }).click();
+  await page.getByRole('link', { name: 'Sauce Demo Sauce Demo https' }).click();
+  await page.locator('div').filter({ hasText: 'Search About Us Log In Sign up' }).nth(1).click();
+  await page.goto('https://sauce-demo.myshopify.com/');
+  await page.getByRole('link', { name: 'Log In' }).click();
+  await page.getByRole('textbox', { name: 'Email Address' }).click();
+  await page.getByRole('textbox', { name: 'Email Address' }).fill('sabairamengr@gmail.com');
+  await page.locator('#login_password').click();
+  await page.getByRole('textbox', { name: 'Password' }).fill('12345678');
+  await page.getByRole('button', { name: 'Sign In' }).click();
+});
